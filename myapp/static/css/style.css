@@ -1,0 +1,22 @@
+h2{
+    color: crimson;
+
+}
+
+p{
+    color: #a05f76;
+}
+
+a{
+    padding: 20px;
+    text-align: center;
+    background-color: #9c2d54;
+    font-size: 24px;
+    text-decoration: none;
+    letter-spacing: 1px;
+
+}
+
+a.hover{
+    background-color: #07b5ef;
+}
